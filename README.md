@@ -28,7 +28,7 @@ Contains (per domain):
 
 ### `data/`
 Contains the three benchmark datasets used in the paper:
-- RealMath
+- MathQA
 - RiddleBench
 - TriviaQA
 
